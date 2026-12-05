@@ -1,0 +1,20 @@
+{
+ "id": "v20261205154025",
+ "tema": "Explique detalhadamente como funciona o sistema GPS, desde o funcionamento dos satélites em órbita até a maneira como um celular consegue identificar a localização de uma pessoa. Aborde como os satélites transmitem sinais, como o aparelho recebe essas informações, como calcula a distância entre os satélites e determina sua posição geográfica. Explique também por que são necessários vários satélites para obter uma localização precisa, qual é o papel da velocidade da luz nesse processo e como aplicativos de navegação utilizam esses dados para indicar caminhos. Apresente informações cientificamente corretas, exemplos práticos e curiosidades interessantes que ajudem a compreender a tecnologia.",
+ "estilo": "explica3d",
+ "titulo": "Sistema GPS",
+ "legenda": "Descubra como funciona o sistema GPS! 📍 Compartilhe suas dúvidas nos comentários! #GPS #Tecnologia #Localização #SistemaDePosicionamentoGlobal",
+ "falas": [
+  "Você já se perguntou como funciona?",
+  "Começa com satélites em órbita",
+  "Eles transmitem sinais para a Terra",
+  "Que são recebidos por receptores",
+  "Que calculam a distância entre os satélites",
+  "E determinam a posição geográfica",
+  "Com vários satélites, a localização é precisa",
+  "A velocidade da luz é fundamental nesse processo",
+  "E agora, você sabe como funciona o GPS? Compartilhe suas dúvidas nos comentários!"
+ ],
+ "criado": "2026-12-05T15:47:36",
+ "status": "previa"
+}
